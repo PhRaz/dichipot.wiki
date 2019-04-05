@@ -4,9 +4,9 @@ Welcome to the dichipot wiki!
 
 *A simple solution to share expenses*
 
-## versions history
+# versions history
 
-### version 0.1 (inprogress)
+## version 0.1 (inprogress)
 
 * First release.
 * User authentication and authorisation with AWS Cognito.
