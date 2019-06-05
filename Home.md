@@ -10,3 +10,7 @@ Welcome to the dichipot wiki!
 
 * First release.
 * User authentication and authorisation with AWS Cognito.
+
+## installation
+
+[installation en dev](_dev_install)
