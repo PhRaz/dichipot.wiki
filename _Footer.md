@@ -1,0 +1,1 @@
+dichipot - une solution simple pour partager les dépenses
