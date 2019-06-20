@@ -1,2 +1,2 @@
-* [installation en prod](_prod_install)
-* [installation en dev](_dev_install)
+* [installation en prod](prod_install)
+* [installation en dev](dev_install)
