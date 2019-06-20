@@ -16,23 +16,17 @@ Liste des idées à creuser ...
 * personnalisation
    * image pour user
    * utiliser une photo (et/ou une couleur) pour background event
-* sondage next feature
-   * offline working
-   * internationalisation
-   * multiple currency
-   * other
 * page de compte utilisateur
 * rotation fichier de log apache
 * ergonomie saisie opération
    * faire un affichage de la somme à répartir et le maintenir à jour en fonction des valeurs saisies dans le formulaire
-* revoir les contraintes sur les collection au niveau front JS avec webpack
-   * control front adresse mail unique pour event
-   * pseudo unique
-   * pas de somme nulle pour les parts
-* version en anglais/français/allemand
-   * configuration événement
-      * euros €
-      * dollars $
-      * livres £
+* revoir les contraintes sur les collection au niveau front
+   * adresse mail unique pour event
+   * pseudo unique pour event
+   * pas de somme nulle pour les parts dans création d'opération
+* version en anglais/français/allemand et configuration événement pour les monnaies
+  * euros €
+  * dollars $
+  * livres £
 * configuration des  notifications pour les participants
 * rendre visible les derniers changements (pastille ‘new’, ‘updated’), faire un log des modifications
