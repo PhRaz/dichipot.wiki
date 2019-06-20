@@ -2,6 +2,11 @@
 
 Liste des idées à creuser ...
 
+* offrir une api permettant d'intégrer un compte dans un autre site web ou application
+  * affichage du bilan d'un compte
+  * affichage d'un formulaire pour entrer une opération sur un compte
+  * générer des liens avec login automatique
+  * afficher le nom de l'utilisateur dans les pages pour un controle, voir si on est bien qui on pense être
 * mettre une requête ajax toutes les minutes (à gérer en fonction du trafic) dans la home pour update tableau de bord et log activité en back
 * installer un client mail pour admin@dichipot.com
    * faire une lambda pour envoyer une réponse automatique
